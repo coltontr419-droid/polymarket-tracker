@@ -1,0 +1,8 @@
+numpy
+pandas
+python-dotenv
+# Accurate CME futures data (historical + live) that matches TradingView.
+# Optional at runtime — the synthetic provider works without it.
+databento
+# Optional: only needed if you connect Hermes via an OpenAI-compatible endpoint.
+openai
