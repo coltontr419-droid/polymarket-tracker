@@ -1,0 +1,7 @@
+# Paste Polymarket wallet addresses here, one per line.
+# Go to https://polymarket.com/leaderboard in your browser,
+# click any top trader's profile, and copy their wallet address from the URL.
+# Lines starting with # are ignored.
+#
+# Example:
+# 0xabc123...
